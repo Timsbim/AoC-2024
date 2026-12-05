@@ -1,4 +1,4 @@
-# Solutions of the [Advent of Code 2024][AoC] mysteries.
+# Solutions to the [Advent of Code 2024][AoC] mysteries.
 
 Thank you [Eric Wastl][Eric] for creating this great source of joy! 🎄
 
